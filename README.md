@@ -31,4 +31,4 @@ The App Router discovers `.md` files with `generateStaticParams`. Each filename 
 
 Run `npm run build` and publish the contents of `out/` at your domain root. Configure your host to build from your publishing branch after each push. Pages CMS commits the files to GitHub. Your host runs the build and deploys the result.
 
-[Next.js setup guide](https://pagescms.org/docs/integrations/nextjs/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/)
+[Next.js setup guide](https://pagescms.org/docs/integrations/nextjs/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/) · [MIT license](LICENSE)

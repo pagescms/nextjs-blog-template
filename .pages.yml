@@ -1,28 +1,16 @@
 media:
-  input: public/assets
-  output: /assets
-  categories: [ "image" ]
+  input: public/uploads
+  output: /uploads
 content:
   - name: posts
     label: Posts
     type: collection
-    path: _posts
-    view:
-      fields: [ coverImage, title, date ]
+    path: content/posts
+    filename: '{primary}.md'
     fields:
-      - { name: title, label: Title, type: string, required: true }
-      - { name: excerpt, label: Excerpt, type: string }
-      - { name: coverImage, label: Cover image, type: image }
-      - { name: date, label: Date, type: date, options: { time: true, format: "yyyy-MM-dd'T'HH:mm:ss.SSS'Z'" } }
-      - name: author
-        label: Author
-        type: object
-        fields:
-          - { name: name, label: Name, type: string }
-          - { name: picture, label: Picture, type: image }
-      - name: ogImage
-        label: Image (social sharing)
-        type: object
-        fields:
-          - { name: url, label: URL, type: image }
-      - { name: body, label: Body, type: rich-text }
+      - { name: title, type: string, required: true }
+      - { name: description, type: text }
+      - { name: author, type: string }
+      - { name: cover, type: image }
+      - { name: date, type: date, required: true }
+      - { name: body, type: rich-text }
